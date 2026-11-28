@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de análisis comercial</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        header {
+            background-color: #1a365d;
+            color: white;
+            padding: 24px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+        .description {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 5px solid #2b6cb0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .kpi-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            border-top: 4px solid #319795;
+            transition: transform 0.2s ease;
+        }
+        .kpi-card:hover {
+            transform: translateY(-4px);
+        }
+        .kpi-card h3 {
+            margin-top: 0;
+            color: #4a5568;
+            font-size: 1.1rem;
+        }
+        .kpi-card .value {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #2b6cb0;
+            margin: 15px 0;
+        }
+        .kpi-card p {
+            color: #718096;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #718096;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Portal de análisis comercial</h1>
+            <p>Instituto Tecnológico Superior de Xalapa - Evaluación Práctica 3</p>
+        </header>
+
+        <section class="description">
+            <h2>Descripción del Sistema</h2>
+            <p>Plataforma para la monitorización de demanda comercial e indicadores clave de ventas a nivel nacional. Diseñada para operar en infraestructuras distribuidas y entornos contenerizados de alta disponibilidad.</p>
+        </section>
+
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <h3>Indicador 1: Unidades Previas Totales</h3>
+                <div class="value" id="kpi-unidades">661 uds.</div>
+                <p>Volumen acumulado en sucursales</p>
+            </div>
+            <div class="kpi-card">
+                <h3>Indicador 2: Ingreso Previo Acumulado</h3>
+                <div class="value" id="kpi-ingresos">$60,605 MXN</div>
+                <p>Ingresos generados en periodos previos</p>
+            </div>
+            <div class="kpi-card">
+                <h3>Indicador 3: % Demanda Alta</h3>
+                <div class="value" id="kpi-demanda">50.00 %</div>
+                <p>Tasa de periodos con alta demanda</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Alumno: Aldo Domínguez Contreras | Matrícula: 237002069 | Servidor: Nginx Alpine</p>
+        </div>
+    </div>
+</body>
+</html>

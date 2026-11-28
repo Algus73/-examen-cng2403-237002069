@@ -1,0 +1,25 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env
+
+# Archivos de Python compilados y caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credenciales y archivos confidenciales
+secrets.json
+*.key
+*.pem
+credentials.yml
+.env.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
